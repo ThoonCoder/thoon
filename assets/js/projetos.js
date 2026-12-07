@@ -26,7 +26,8 @@ window.PROJETOS = [
     ],
     stack: ["HTML/CSS/JS", "PHP", "API REST", "JWT"],
     img: "assets/img/work/mare.webp",
-    mobile: "assets/img/work/mare_m.webp"
+    mobile: "assets/img/work/mare_m.webp",
+    link: "https://maretransportes.com/"
   },
   {
     id: "belas-artes",
