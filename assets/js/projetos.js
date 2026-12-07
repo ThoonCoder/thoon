@@ -125,6 +125,24 @@ window.PROJETOS = [
     link: "https://guh-burguer.vercel.app/"
   },
   {
+    id: "waves-system",
+    tipo: "sistema",
+    destaque: true,
+    titulo: "Waves System — Maré Transportes",
+    segmento: "Gestão de demandas e projetos",
+    resumo: "Sistema interno da transportadora que reúne demandas, projetos de melhoria, equipes e compromissos em um só lugar.",
+    desafio: "As demandas da operação chegavam por WhatsApp, telefone e e-mail, e a gestão não sabia o que estava atrasado, quem era o responsável nem quanto cada setor entregava.",
+    entrega: [
+      "Demandas com prioridade, prazo e responsável, em kanban, lista, tabela, calendário e linha do tempo",
+      "Waves: projetos de melhoria com etapas e equipe, valendo pontos num ranking do time",
+      "Painel de urgências, chat interno, agenda de reuniões e análise de causa raiz (Ishikawa)",
+      "Relatórios por setor e colaborador exportados em Excel e PDF, tema escuro e uso no celular"
+    ],
+    stack: ["React", "Vite", "API REST", "PWA"],
+    img: "assets/img/work/waves.webp",
+    mobile: "assets/img/work/waves_m.webp"
+  },
+  {
     id: "guhburguer-pdv",
     tipo: "sistema",
     destaque: true,
